@@ -1,0 +1,11 @@
+faster-whisper>=1.0.3
+transformers>=4.46.0
+sentencepiece>=0.2.0
+accelerate>=1.1.0
+soundfile>=0.12.1
+numpy<2.0
+piper-tts>=1.2.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.17
+sacrebleu>=2.4.0

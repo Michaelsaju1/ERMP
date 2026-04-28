@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ERMP — Emergency Translation</title>
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+
+<div id="offline-banner">🔒 OFFLINE — No network connection required</div>
+
+<header>
+  <h1>ERMP</h1>
+  <div id="header-controls">
+    <label class="toggle">
+      <input type="checkbox" id="glossary-toggle" checked />
+      <span>Glossary override</span>
+    </label>
+    <span id="status">Loading models…</span>
+  </div>
+</header>
+
+<main>
+  <section class="panel marine" id="marine-panel">
+    <button class="big-button" id="marine-btn" data-src="en" data-tgt="es">
+      <span class="emoji">🎤</span>
+      <span class="label">MARINE</span>
+      <span class="hint">Hold SPACE or this button — speak English</span>
+    </button>
+    <div class="transcript-row">
+      <div class="transcript">
+        <div class="transcript-label">YOU SAID (EN)</div>
+        <div class="transcript-text" id="marine-source">—</div>
+      </div>
+      <div class="transcript">
+        <div class="transcript-label">TRANSLATED (ES)</div>
+        <div class="transcript-text" id="marine-target">—</div>
+      </div>
+    </div>
+    <div class="confidence-bar"><div class="confidence-fill" id="marine-conf"></div></div>
+  </section>
+
+  <section class="panel civilian" id="civilian-panel">
+    <button class="big-button" id="civilian-btn" data-src="es" data-tgt="en">
+      <span class="emoji">🎤</span>
+      <span class="label">CIVILIAN</span>
+      <span class="hint">Mantén SHIFT+ESPACIO — habla en español</span>
+    </button>
+    <div class="transcript-row">
+      <div class="transcript">
+        <div class="transcript-label">DIJERON (ES)</div>
+        <div class="transcript-text" id="civilian-source">—</div>
+      </div>
+      <div class="transcript">
+        <div class="transcript-label">TRANSLATED (EN)</div>
+        <div class="transcript-text" id="civilian-target">—</div>
+      </div>
+    </div>
+    <div class="confidence-bar"><div class="confidence-fill" id="civilian-conf"></div></div>
+  </section>
+</main>
+
+<audio id="player" autoplay playsinline></audio>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
